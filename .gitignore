@@ -1,0 +1,34 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Volúmenes Docker (si se hace bind mount local)
+data/
+postgres-data/
+redis-data/
+infisical-data/
+
+# Backups locales
+backups/
+
+# Node / Python (para services/ a futuro)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
